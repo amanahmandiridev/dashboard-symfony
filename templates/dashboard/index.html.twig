@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Symfony CRM Dashboard</title></head>
+<body>
+    <h1>CRM Dashboard</h1>
+    <ul>
+        {% for stat in stats %}
+            <li>{{ stat.label }}: {{ stat.value }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
